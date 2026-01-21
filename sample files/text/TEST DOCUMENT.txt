@@ -1,0 +1,19 @@
+TEST DOCUMENT
+=============
+
+This is a sample text document for testing the BioCloud system.
+
+File Information:
+- Type: Text document
+- Size: Small (for quick upload)
+- Purpose: Testing file upload functionality
+
+Instructions:
+1. Upload this file as a document
+2. Try setting different visibility levels
+3. Test download functionality
+
+System Features Demonstrated:
+- File encryption
+- Role-based access control
+- Audit logging

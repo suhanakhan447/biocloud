@@ -1,0 +1,34 @@
+BIOINFORMATICS ASSIGNMENT
+=========================
+
+Student: John Doe
+Student ID: S123456
+Course: BIO 401 - Advanced Genomics
+Due Date: January 20, 2024
+Professor: Dr. Williams
+
+ASSIGNMENT: DNA SEQUENCE ANALYSIS
+
+TASK 1: Sequence Alignment
+----------------------------
+Given DNA sequences:
+Seq1: ATCGATCGATCG
+Seq2: ATCGATCGTACG
+
+Perform pairwise alignment and calculate similarity score.
+
+TASK 2: Variant Calling
+------------------------
+Analyze the provided VCF file and identify:
+1. Number of SNPs
+2. Number of indels
+3. Pathogenic variants
+
+TASK 3: Research Ethics
+------------------------
+Discuss the ethical considerations of DNA data sharing.
+
+SUBMISSION:
+Please upload your analysis and report.
+
+ACCESS: Students and above can view

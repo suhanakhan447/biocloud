@@ -1,0 +1,35 @@
+CLINICAL SUMMARY FOR PATIENT DNA
+================================
+
+Patient Code: PAT001
+Date of Birth: 1985-03-15
+Date of Collection: 2024-01-15
+Clinician: Dr. Jane Smith
+Hospital: City Medical Center
+
+CLINICAL HISTORY:
+- Family history of breast cancer (mother, maternal aunt)
+- Previous screening: Mammogram (2023) - negative
+- Genetic counseling completed
+
+SEQUENCING FINDINGS:
+- Variant detected: BRCA1 c.68_69delAG
+- Classification: Pathogenic (Class 5)
+- Zygosity: Heterozygous
+- Population frequency: 0.001%
+
+CLINICAL IMPLICATIONS:
+1. Increased breast cancer risk (85% lifetime)
+2. Increased ovarian cancer risk (45% lifetime)
+3. Preventive options available
+
+RECOMMENDATIONS:
+1. Increased surveillance (6-month mammogram)
+2. Consider risk-reducing surgery
+3. Family testing recommended
+
+NOTE FOR RESEARCHERS:
+This is a de-identified summary for research collaboration.
+Actual patient DNA is kept private.
+
+SENSITIVITY: MEDIUM (Researchers can access)

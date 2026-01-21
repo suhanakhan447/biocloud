@@ -1,0 +1,7 @@
+>TEST_SEQUENCE_1
+ATCGATCGATCGATCGATCG
+>TEST_SEQUENCE_2
+GCTAGCTAGCTAGCTAGCTA
+
+This is a test FASTA file for demonstration.
+You can rename it to .fasta for testing.
